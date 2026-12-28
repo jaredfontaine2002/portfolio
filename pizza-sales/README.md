@@ -4,6 +4,12 @@
 *"When Does a Pizza Restaurant Actually Make Its Money? — Demand, Dayparts & Menu Engineering"*
 Dataset: Maven Analytics 2015 Pizza Sales — 21,350 orders, 49,574 pizzas, $817,860 revenue, one store, one year.
 
+## The three views
+
+![Home — KPIs, order size, dayparts](images/home.png)
+![Menu Engineering — Kasavana & Smith quadrants, Food Cost % slider](images/menu-engineering.png)
+![Demand Planning — hour × weekday heatmap with totals](images/demand-planning.png)
+
 ## The business problem
 
 A single-store pizza restaurant makes its money in narrow windows — which hours, which days, and which menu items actually carry the year? This project answers three questions a GM can act on: **when** demand lands (dayparts and the hour × weekday heatmap), **what** carries the menu (a Kasavana & Smith menu-engineering classification of all 32 pizzas), and **how big** the typical order is (the 1–2 pizza core is 66.8% of all orders).
