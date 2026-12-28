@@ -62,4 +62,27 @@ Expected output, spot-checked against the dashboard:
 
 ## The three views
 
+![1 Growth](images/view1-growth.png)
+![2 Season & Markets](images/view2-season-markets.png)
+![3 The Cycling Case](images/view3-cycling-case.png)
+
+Live, in order: [1 Growth](https://public.tableau.com/app/profile/jared.fontaine/viz/AlbaniaTourismGrowthSeasonsSourceMarketsandtheCaseforCycling/1Growth) · [2 Season & Markets](https://public.tableau.com/app/profile/jared.fontaine/viz/AlbaniaTourismGrowthSeasonsSourceMarketsandtheCaseforCycling/2SeasonMarkets) · [3 The Cycling Case](https://public.tableau.com/app/profile/jared.fontaine/viz/AlbaniaTourismGrowthSeasonsSourceMarketsandtheCaseforCycling/3TheCyclingCase) — View 2's market bars are clickable (highlight action).
+
+## Verified run (Dec 28, 2026)
+
+Dialect: standard SQL — executed as shipped against the five CSVs in SQLite (window functions `LAG()` / `SUM() OVER ()` are portable to DuckDB, Postgres and BigQuery). To reproduce: load each CSV in `/data` as a table of the same name and run `albania_kpis.sql` top to bottom.
+
+Expected output, spot-checked against the dashboard:
+
+| Check | Result |
+|---|---|
+| Q1 — 2025 entries index (2019 = 100) | 194.6 (+94.6% vs 2019); 2025 YoY +6.6% |
+| Q2 — receipts per entry, 2025 | €459 (2019: €325; 2024: €427) |
+| Q3 — Core Fly-In Targets total | 1,384,197 entries = 11.1% of all entries |
+| Q5a — top-10 share sum | 81.8% (≤ 100% ✓) |
+| Q5b — duplicate years | none ✓ |
+| Q5c — null arrival counts | 0 ✓ |
+
+## The three views
+
 Live, in order: [1 Growth](https://public.tableau.com/app/profile/jared.fontaine/viz/AlbaniaTourismGrowthSeasonsSourceMarketsandtheCaseforCycling/1Growth) · [2 Season & Markets](https://public.tableau.com/app/profile/jared.fontaine/viz/AlbaniaTourismGrowthSeasonsSourceMarketsandtheCaseforCycling/2SeasonMarkets) · [3 The Cycling Case](https://public.tableau.com/app/profile/jared.fontaine/viz/AlbaniaTourismGrowthSeasonsSourceMarketsandtheCaseforCycling/3TheCyclingCase) — View 2's market bars are clickable (highlight action).
