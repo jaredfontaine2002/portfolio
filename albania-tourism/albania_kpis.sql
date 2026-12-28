@@ -65,7 +65,7 @@ SELECT
 FROM arrivals_by_country
 ORDER BY foreign_citizen_entries_2025 DESC;
 -- Core Fly-In Targets total 1,384,197 = 11.1% of all entries;
--- Mixed / Secondary 1,600,484 = 12.8%; Regional Neighbours 7,211,707 = 57.8%.
+-- Mixed / Secondary 1,600,484 = 12.8%; Regional Neighbours 7,211,707 = 57.9%.
 -- Italy is grouped as a marketing audience, not on a claim that all
 -- Italian arrivals fly (ferry traffic via Durres and Vlore is material).
 
