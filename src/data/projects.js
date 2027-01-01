@@ -19,23 +19,98 @@ export const projects = [
     ],
   },
   {
+    id: 'curated-brand-demand',
+    lane: 'data',
+    title: 'Curated Brand Demand — Which Snowboard Brands Are Customers Asking For?',
+    status: 'Sample — synthetic data (recreation of real client work)',
+    statusTone: 'sample',
+    image: {
+      src: 'https://public.tableau.com/static/images/Wh/WhichSnowboardBrandsandModelsAreCustomersActuallyAskingFor/ExecutiveSummary/1.png',
+      alt: 'Executive Summary view of the Curated brand-demand Tableau dashboard (synthetic data): 25,412 requests, Jones 48.4% share, top 8 models 60.4% of requests',
+    },
+    description:
+      'A recreation of my real paid consulting work for Curated.com in May 2023: I cleaned product request data in SQL and BigQuery and built brand-level Looker dashboards by SKU and model for Jones, Bataleon, and Nidecker, to show product demand to prospective brand partners. This version is rebuilt in Tableau on fully synthetic data modelled on the original schema — no client data is shown. Requests are a demand signal, never sales or revenue.',
+    proof: '25,412 synthetic requests, Nov 2022–Apr 2023, across 91 SKUs and 21 model lines. Jones took 48.4% of requests; the top 8 models account for 60.4%. Includes a Pareto deep dive and a brand-locked Partner Pitch view, so a partner sees only its own brand.',
+    tags: ['Tableau', 'SQL', 'BigQuery', 'Looker', 'Data Cleaning', 'Pareto Analysis'],
+    links: [
+      { label: 'Tableau dashboard', url: 'https://public.tableau.com/app/profile/jared.fontaine/viz/WhichSnowboardBrandsandModelsAreCustomersActuallyAskingFor/ExecutiveSummary' },
+      { label: 'GitHub — SQL & README', url: 'https://github.com/jaredfontaine2002/portfolio/tree/main/curated-brand-demand' },
+    ],
+  },
+  {
     id: 'ridemetrics',
     lane: 'data',
     title: 'RideMetrics — Retention, Churn & A/B Test Analytics',
     status: 'Sample — synthetic data',
     statusTone: 'sample',
     image: {
-      src: 'images/ridemetrics-rfm.svg',
-      alt: 'Bar chart of revenue share by RFM segment from RideMetrics (synthetic data): Champions 40.4% of revenue, Loyal 24.8%, At Risk 17.3%, Lost 10.5%, Potential 4.1%, Other 2.9%',
+      src: 'https://public.tableau.com/static/images/Ri/RideMetricsE-commerceCustomerAnalyticsTableau/ExecutiveOverview/1.png',
+      alt: 'Executive Overview view of the rebuilt RideMetrics Tableau dashboard (synthetic data): $19,459,486 gross revenue, 11,841 orders, 2,500 customers',
     },
     description:
-      'Built to answer four questions for a DTC bike shop: who comes back, who is about to churn, does a $75 free-shipping threshold actually sell more, and what does next season look like? Behind the answers: a DuckDB + dbt warehouse, cohort and RFM analysis, a properly powered A/B test, a leakage-free churn model, and a backtested revenue forecast — delivered in a 5-tab Streamlit dashboard with a Tableau / Power BI rebuild spec.',
-    proof: 'A/B test: $75 free-shipping threshold lifted conversion 9.99% vs 8.48% (+17.7%, 95% CI [+0.83pp, +2.18pp], p<0.001) — ship decision. Churn: logistic regression AUC 0.773, 559 customers flagged high risk. Champions = 40.4% of revenue.',
-    tags: ['SQL', 'dbt', 'DuckDB', 'Python', 'scikit-learn', 'A/B Testing', 'Cohort & RFM', 'Forecasting', 'Streamlit'],
+      'Built to answer four questions for a DTC bike shop: who comes back, who is about to churn, does a $75 free-shipping threshold actually sell more, and what does next season look like? Behind the answers: a DuckDB + dbt warehouse, cohort and RFM analysis, a properly powered A/B test, a leakage-free churn model, and a backtested revenue forecast. The analysis is now also delivered as a rebuilt 3-view Tableau workbook — Executive Overview, Customer Segments, and Retention & Churn Risk — on synthetic data.',
+    proof: 'Tableau workbook (figures verified in-workbook): $19,459,486 gross revenue, 11,841 orders, $1,643.40 average order value, 2,500 customers, 88.6% repeat rate, and 874 customers flagged at risk. A/B test: the $75 free-shipping threshold lifted conversion 9.99% vs 8.48% (+17.7%, p<0.001) — ship decision.',
+    tags: ['Tableau', 'SQL', 'dbt', 'DuckDB', 'Python', 'scikit-learn', 'A/B Testing', 'Cohort & RFM', 'Forecasting', 'Streamlit'],
     links: [
       { label: 'Live dashboard', url: 'https://ridemetrics.onrender.com' },
-      { label: 'Tableau: Retention & Churn Analysis', url: 'https://public.tableau.com/app/profile/jared.fontaine/viz/RideMetricsCustomerRetentionChurnAnalysis/RideMetricsCustomerRetentionChurnAnalysis' },
+      { label: 'Tableau dashboard', url: 'https://public.tableau.com/app/profile/jared.fontaine/viz/RideMetricsE-commerceCustomerAnalyticsTableau/ExecutiveOverview' },
       { label: 'GitHub', url: 'https://github.com/jaredfontaine2002/ridemetrics-analytics' },
+    ],
+  },
+  {
+    id: 'wju-operating-review',
+    lane: 'data',
+    title: 'Small Private University Operating Review',
+    status: 'Sample — synthetic data',
+    statusTone: 'sample',
+    image: {
+      src: 'https://public.tableau.com/static/images/Sm/SmallPrivateUniversityOperatingReviewEnrollmentFunnelAdvancementBudgetStewardship/CabinetExecutiveSummary/1.png',
+      alt: 'Cabinet Executive Summary view of the Small Private University Operating Review Tableau dashboard (synthetic data): 5,410 applications, 83.2% retention',
+    },
+    description:
+      'A recreation of the marketing data analyst reporting I did at a small private university (Wheeling Jesuit), rebuilt in Tableau on fully synthetic data — no real institution or student data. Four views cover the enrollment funnel, retention, advancement, and budget stewardship, with every rate recomputed from record-level counts.',
+    proof: '5,410 applications, 64.9% admit rate, 28.6% yield, and 83.2% first-to-second-year retention (weighted) — all on synthetic demo data.',
+    tags: ['Tableau', 'SQL', 'Higher Education', 'Enrollment Analytics'],
+    links: [
+      { label: 'Tableau dashboard', url: 'https://public.tableau.com/app/profile/jared.fontaine/viz/SmallPrivateUniversityOperatingReviewEnrollmentFunnelAdvancementBudgetStewardship/CabinetExecutiveSummary' },
+    ],
+  },
+  {
+    id: 'pizza-sales',
+    lane: 'data',
+    title: 'When Does a Pizza Restaurant Actually Make Its Money?',
+    status: 'Sample — synthetic/demo data',
+    statusTone: 'sample',
+    image: {
+      src: 'https://public.tableau.com/static/images/Pi/Pizza_sales_2/Home/1.png',
+      alt: 'Home view of the pizza sales Tableau dashboard (demo data): 21,350 orders and $817,860.05 revenue, with demand by daypart',
+    },
+    description:
+      'A Tableau dashboard on demand, dayparts, and menu engineering (Kasavana & Smith) for a pizza restaurant. Three views — Home, Menu Engineering, and Demand Planning — with an interactive food-cost parameter and quadrant shares, so menu decisions can be tested instead of guessed.',
+    proof: '21,350 orders, $817,860.05 in revenue, and a $38.31 average order value on demo data.',
+    tags: ['Tableau', 'SQL', 'Menu Engineering', 'Restaurant Analytics'],
+    links: [
+      { label: 'Tableau dashboard', url: 'https://public.tableau.com/app/profile/jared.fontaine/viz/Pizza_sales_2/Home' },
+      { label: 'GitHub — SQL & README', url: 'https://github.com/jaredfontaine2002/portfolio/tree/main/pizza-sales' },
+    ],
+  },
+  {
+    id: 'albania-tourism',
+    lane: 'data',
+    title: 'Albania Tourism — Growth, Seasons, Source Markets and the Case for Cycling',
+    status: 'Live — real published data',
+    statusTone: 'live',
+    image: {
+      src: 'https://public.tableau.com/static/images/Al/AlbaniaTourismGrowthSeasonsSourceMarketsandtheCaseforCycling/3TheCyclingCase/1.png',
+      alt: 'The Cycling Case view of the Albania Tourism Tableau dashboard (real INSTAT and Bank of Albania data), with the verdict: go, carefully',
+    },
+    description:
+      'A Tableau dashboard built on real INSTAT and Bank of Albania data, answering whether Albania is the right place — and this the right moment — for a cycling tour business. Three views cover growth, seasons and source markets, and the cycling case, with an honest verdict panel: the data proves visitors come to Albania; it does not by itself prove they will buy a cycling tour.',
+    proof: 'Foreign entries rose from 4,131,242 in 2015 to 12,466,038 in 2025, and travel receipts from €1.35bn to €5.724bn. Regional Neighbours are 57.9% of entries and the top 10 markets 81.8%. Verdict on the dashboard: go, carefully.',
+    tags: ['Tableau', 'SQL', 'Tourism Analytics', 'Market Analysis'],
+    links: [
+      { label: 'Tableau dashboard', url: 'https://public.tableau.com/app/profile/jared.fontaine/viz/AlbaniaTourismGrowthSeasonsSourceMarketsandtheCaseforCycling' },
+      { label: 'GitHub — data & SQL', url: 'https://github.com/jaredfontaine2002/portfolio/tree/main/albania-tourism' },
     ],
   },
   {
